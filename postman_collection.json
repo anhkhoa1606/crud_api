@@ -1,0 +1,80 @@
+{
+  "info": {
+    "name": "CRUD API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get all FAQs",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/faqs"
+      }
+    },
+    {
+      "name": "Create FAQ",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/faqs",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"question\": \"New FAQ?\", \"answer\": \"Yes it is.\"}"
+        }
+      }
+    },
+    {
+      "name": "Update FAQ",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:3000/api/faqs/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"answer\": \"Updated answer.\"}"
+        }
+      }
+    },
+    {
+      "name": "Delete FAQ",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/faqs/1"
+      }
+    },
+    {
+      "name": "Get all Questions",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/questions"
+      }
+    },
+    {
+      "name": "Create Question",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:3000/api/questions",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"question\": \"New Q?\", \"answer\": \"Yes.\"}"
+        }
+      }
+    },
+    {
+      "name": "Update Question",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:3000/api/questions/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"answer\": \"Updated answer.\"}"
+        }
+      }
+    },
+    {
+      "name": "Delete Question",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/questions/1"
+      }
+    }
+  ]
+}
